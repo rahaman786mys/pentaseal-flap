@@ -1,0 +1,120 @@
+{
+  "chainId": 97,
+  "network": "BSC Testnet",
+  "portal": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "testUsd": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+  "tokenImpl": "0x7777c57ff7dc441c1715b2e36fa581c48B782222",
+  "guardian": "0x00004d58290854c5E9880F4b5B1993c6Ad8b0000",
+  "deployer": "0xFAe501de460a3e4E9fa69af3301f42b279494f14",
+  "factory": "0x7781e559da219e5aefa79cc6e8b718663253addb",
+  "implementation": "0xb9ac5151f88dee7fe26a84aa30cf615f54cf724e",
+  "beacon": "0xF16BEd7241056A29cf126044e283Ee2DC09f6125",
+  "tokenMeta": {
+    "cid": "bafkreiee6ulu4re2cpeyknof2jr76by4sfceebu24bwq5pn5ybpjn4xgfq",
+    "image": "logo.png",
+    "description": "Five sealed lots. One fair price. FHE-sealed allocation launches on Flap Pool Launch (BSC testnet prototype, test USD only).",
+    "website": "https://github.com/rahaman786mys/pentaseal-flap",
+    "twitter": "https://x.com/envel_xyz",
+    "creator": "0xFAe501de460a3e4E9fa69af3301f42b279494f14",
+    "uploadedAt": "2026-12-22T05:38:01.099Z"
+  },
+  "factoryTxs": {
+    "deployImplementation": "0xd650db139d4aacd8a130a01d763861977dfc36e6540fc8b86fd209017d5080db",
+    "deployFactory": "0x87a50456984ae2b53e1682ebbe6cd281dd080a63cba9605c9b0bc84785c62acb"
+  },
+  "flagship": {
+    "label": "flagship",
+    "launcher": "0xBbf400819174E856b5fFD944f3E21d329D10B9B6",
+    "name": "Pentaseal",
+    "symbol": "PSEAL",
+    "quoteToken": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+    "ticketUnits": "1000",
+    "reserveUnits": "300",
+    "unitScale": "1000000000000000000",
+    "ticketAmount": "1000000000000000000000",
+    "closeTime": "1797919689",
+    "createdTx": "0x2870ba0e197f2155d24f752da24f36f5e2d99f654ac5248b957fa3e345eb7637",
+    "createdBlock": 149905568,
+    "description": "{\"v\":1,\"name\":\"Pentaseal\",\"symbol\":\"PSEAL\",\"quoteToken\":\"0x190c989d5665a0e404b444b53cae9abcfb600157\",\"targetRaise\":\"1500000000000000000000\",\"poolTokenRatio\":\"500000000000000000\",\"titleZh\":\"五封标拍卖发射\",\"titleEn\":\"Five sealed lots\",\"summaryZh\":\"五个等额份额，统一暗标竞价。固定保证金；第五高价清算；多数投标永久保密。\",\"summaryEn\":\"Five equal lots. One fixed ticket. Bids are FHE-sealed and stay secret; the fifth-highest bid sets one clearing price, the pool opens at that price via Flap, and losing bids are never revealed.\"}",
+    "bidCount": 10,
+    "bids": [
+      {
+        "key": "w0",
+        "address": "0xF6D01cE0Cd8F5F49bF2F362EF1cA9bc9cA87CbFC",
+        "txHash": "0x05c3ad0dcf16ec7ff9eb364b22f926bd58d6eab0013e396cb4b8b248eea16d93",
+        "block": 149905681
+      },
+      {
+        "key": "w1",
+        "address": "0xb9BB354E7371914F49907b7Aa051E0e961670641",
+        "txHash": "0x2addcd63b645025dc3956db412761650ca84025fd5f893bac8f1b43c9d997f62",
+        "block": 149906448
+      },
+      {
+        "key": "w2",
+        "address": "0xA4e489a028136667B0571f48468EcA9C4E74E476",
+        "txHash": "0x630cd49ce946046ee9ea22d7aac57dc9296531e91621aee155e80d4a45c2a42f",
+        "block": 149906474
+      },
+      {
+        "key": "w3",
+        "address": "0x8Db24bC6f494301A21b6d5c1e118aB7d63f27286",
+        "txHash": "0x94103ceec5acc2372ce0debd04607bcd526897e14f08d7524826809bad9be872",
+        "block": 149906520
+      },
+      {
+        "key": "w4",
+        "address": "0x256583f4693e7a110D69BcA6b8Ab72d19946f1E6",
+        "txHash": "0xf49351bad83feb6664626e867cc5bf069769eeaec64d7e4f54eed0adc440f255",
+        "block": 149906548
+      },
+      {
+        "key": "w5",
+        "address": "0xc25E4aACdd6987FF647506f0e3775b11Dc975BfF",
+        "txHash": "0xbc15a27d762e70c6672d5a0d4816de54e59cf5f93506ff51fc5c39a71d84636f",
+        "block": 149906592
+      },
+      {
+        "key": "w6",
+        "address": "0x9043Fa8DB73c8B1120B77BE52242b344E2903CB7",
+        "txHash": "0x1dde90405ffa987439a2d72d171140c75f9b951fb1ceae815a20037ecafc6854",
+        "block": 149906633
+      },
+      {
+        "key": "w7",
+        "address": "0xC7A06b062ECDAFD29bA3d4Ec8601aca895C83d0f",
+        "txHash": "0x50873fc2d9ac62362246b6f5b68af4d4340c0a781d43e8da58a1df6947baa4aa",
+        "block": 149906684
+      },
+      {
+        "key": "w8",
+        "address": "0xe4c14de4842D04667CaaB8AA1aD1ef5394f506c3",
+        "txHash": "0x301373014068c9df06593e9d1f21e3b3e7e8c088d615f646a50be182aa390ebd",
+        "block": 149906716
+      },
+      {
+        "key": "w9",
+        "address": "0x006338f28E6cd0165DF635e799ED4d7Ccc58C549",
+        "txHash": "0xf641c725163a79879da76ac4fac343a3a71b36158542dd03d0ece6c6f2773f51",
+        "block": 149906752
+      }
+    ],
+    "requestRevealTx": null,
+    "settleTx": null,
+    "settleBlock": null,
+    "handles": null,
+    "publicClearValues": null,
+    "phase": 0,
+    "settled": false,
+    "failed": false,
+    "launched": false,
+    "clearingPriceUnits": null,
+    "clearingPrice": null,
+    "poolQuote": null,
+    "poolToken": null,
+    "token": null,
+    "pool": null,
+    "claims": []
+  },
+  "generatedAt": "2026-12-22T05:48:07.889Z"
+}

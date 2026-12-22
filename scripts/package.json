@@ -1,0 +1,20 @@
+{
+  "name": "pentaseal-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Operator scripts for Pentaseal (BSC testnet prototype)",
+  "scripts": {
+    "salt": "node mine-salt.mjs",
+    "deploy": "node deploy.mjs",
+    "round": "node create-round.mjs",
+    "bid": "node bid.mjs",
+    "keeper": "node keeper.mjs",
+    "claim": "node claim.mjs",
+    "evidence": "node evidence.mjs"
+  },
+  "dependencies": {
+    "@zama-fhe/sdk": "3.9.2",
+    "viem": "2.58.14"
+  }
+}

@@ -1,0 +1,13 @@
+out/
+cache/
+broadcast/
+.env
+.env.*
+.secrets/
+node_modules/
+.next/
+app/out/
+*.log
+*.tsbuildinfo
+.DS_Store
+__pycache__/

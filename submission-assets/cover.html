@@ -1,0 +1,28 @@
+﻿<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;background:#061013;overflow:hidden;font-family:Georgia,'Times New Roman',serif;color:#f3ead9}
+.wrap{position:relative;width:1280px;height:720px;background:radial-gradient(900px 500px at 78% 28%,#1b4a47 0%,#0a181b 52%,#061013 100%);display:flex;align-items:center;padding:0 90px;gap:56px}
+.frame{position:absolute;inset:28px;border:1px solid rgba(217,180,111,.32);border-radius:20px}
+.left{flex:1.1;position:relative;z-index:2}
+.kicker{font-family:Arial,sans-serif;letter-spacing:.36em;font-size:15px;color:#d9b46f;text-transform:uppercase;margin-bottom:26px}
+h1{font-size:88px;line-height:.98;font-weight:500;letter-spacing:.01em}
+h1 em{font-style:normal;color:#d9b46f}
+.sub{font-family:Arial,sans-serif;font-size:20px;color:#b7cdc8;margin-top:26px;max-width:560px;line-height:1.55}
+.chips{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}
+.chip{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border:1px solid rgba(217,180,111,.32);border-radius:999px;color:#d9b46f}
+.right{flex:.9;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.lots{display:flex;gap:16px;align-items:flex-end;margin-bottom:34px}
+.lot{width:60px;height:160px;border:1.5px solid #d9b46f;border-radius:30px 30px 10px 10px;background:linear-gradient(180deg,rgba(217,180,111,.34),rgba(217,180,111,.05));position:relative;box-shadow:0 0 36px rgba(217,180,111,.12)}
+.lot:nth-child(2){height:196px}.lot:nth-child(3){height:232px}.lot:nth-child(4){height:196px}.lot:nth-child(5){height:160px}
+.lot:after{content:"";position:absolute;left:50%;top:48%;width:18px;height:18px;border:1.5px solid #f3ead9;border-radius:50%;transform:translateX(-50%);background:rgba(6,16,19,.7)}
+.wordmark{font-size:54px;letter-spacing:.12em}
+.wordmark span{color:#d9b46f}
+.tag{font-family:Arial,sans-serif;font-size:14px;letter-spacing:.24em;color:#88a39e;text-transform:uppercase;margin-top:14px}
+.footer{position:absolute;left:90px;bottom:48px;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.14em;color:#7d9691;text-transform:uppercase;z-index:2}
+</style></head><body><div class="wrap"><div class="frame"></div>
+<div class="left"><div class="kicker">Flap Pool Launch · BSC Testnet</div><h1>Five sealed lots.<br><em>One fair price.</em></h1>
+<div class="sub">FHE-sealed allocation launches on Flap. Encrypted bids, a single clearing price, and losing bids that never open.</div>
+<div class="chips"><span class="chip">Real Flap Portal launch</span><span class="chip">Zama FHEVM</span><span class="chip">No reveal phase</span></div></div>
+<div class="right"><div class="lots"><div class="lot"></div><div class="lot"></div><div class="lot"></div><div class="lot"></div><div class="lot"></div></div>
+<div class="wordmark">PENTA<span>SEAL</span></div><div class="tag">Testnet prototype · test USD only</div></div>
+<div class="footer">Bids encrypted with Zama FHE · Losing bids stay sealed forever</div></div></body></html>
