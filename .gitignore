@@ -11,3 +11,8 @@ app/out/
 *.tsbuildinfo
 .DS_Store
 __pycache__/
+.local-preview/
+video/audio/
+video/segments/
+video/slides/
+video/frame-*.jpg

@@ -27,8 +27,9 @@ Built for the **Flap — Privacy-Powered Token Launches** track of the **BNB Cha
 |---|---|
 | **Live app** | https://rahaman786mys.github.io/pentaseal-flap/ |
 | **Codebase** | https://github.com/rahaman786mys/pentaseal-flap |
-| **Demo video** | {{VIDEO_URL}} |
-| **X thread** | {{X_URL}} |
+| **HackQuest project** | https://www.hackquest.io/projects/Pentaseal (submitted to the Flap track) |
+| **Demo video** | https://youtu.be/zmJiNVomBlk |
+| **X thread** | https://x.com/envel_xyz/status/2135277598733447502 |
 | **Flap Pool Launch Portal (testnet)** | [`0x000042108465206185A077Edc3F3fd2b49060000`](https://testnet.bscscan.com/address/0x000042108465206185A077Edc3F3fd2b49060000) |
 | **Flagship Launcher** | [`0x072593DFD5C17F29fc41b2534d94d18f919aad48`](https://testnet.bscscan.com/address/0x072593DFD5C17F29fc41b2534d94d18f919aad48) |
 | **Flagship token (0x7777)** | [`0xA85Ff926c152383C344e5eD0Cf6b961da4437777`](https://testnet.bscscan.com/address/0xA85Ff926c152383C344e5eD0Cf6b961da4437777) |
