@@ -33,6 +33,7 @@ Built for the **Flap — Privacy-Powered Token Launches** track of the **BNB Cha
 | **Flagship Launcher** | [`0x072593DFD5C17F29fc41b2534d94d18f919aad48`](https://testnet.bscscan.com/address/0x072593DFD5C17F29fc41b2534d94d18f919aad48) |
 | **Flagship token (0x7777)** | [`0xA85Ff926c152383C344e5eD0Cf6b961da4437777`](https://testnet.bscscan.com/address/0xA85Ff926c152383C344e5eD0Cf6b961da4437777) |
 | **Flagship V2 pool** | [`0x5a1e6C19484Ca059e561400558897Fa69cddA1e4`](https://testnet.bscscan.com/address/0x5a1e6C19484Ca059e561400558897Fa69cddA1e4) |
+| **Sourcify** | implementation + factory `match` (creation + runtime) — [docs/SOURCIFY.md](docs/SOURCIFY.md) |
 
 ## At a glance
 

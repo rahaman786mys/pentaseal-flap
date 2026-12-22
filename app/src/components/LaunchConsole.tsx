@@ -82,7 +82,7 @@ export function LaunchConsole() {
   };
 
   return (
-    <div className="grid" style={{ gridTemplateColumns: "minmax(0, 1.1fr) minmax(0, .9fr)", gap: 22 }}>
+    <div className="split">
       <div className="panel">
         <div className="eyebrow" style={{ marginBottom: 8 }}>Create a round · Flap Portal newLauncher</div>
         <h2 style={{ fontSize: "clamp(1.8rem, 3vw, 2.5rem)", marginBottom: 10 }}>Launch five sealed lots.</h2>

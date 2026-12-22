@@ -157,7 +157,7 @@ export function BidConsole() {
   const canEmergency = state.loaded && !state.settled && !state.cancelled && now > state.closeTime + 3 * 86400 && user?.hasBid && !user?.claimed;
 
   return (
-    <div className="grid" style={{ gridTemplateColumns: "minmax(0, 1.1fr) minmax(0, .9fr)", gap: 22 }}>
+    <div className="split">
       <div className="panel">
         <div className="eyebrow" style={{ marginBottom: 8 }}>Bid console · BSC testnet</div>
         <h2 style={{ fontSize: "clamp(1.8rem, 3vw, 2.5rem)", marginBottom: 10 }}>Seal a bid without showing it.</h2>
