@@ -1,0 +1,476 @@
+{
+  "generatedAt": "2026-12-22T06:45:22.070Z",
+  "chainId": 97,
+  "network": "BSC Testnet",
+  "label": "flagship",
+  "launcher": "0x072593DFD5C17F29fc41b2534d94d18f919aad48",
+  "factory": "0x7cc935c71a54a77ad25352a9d57f2b6b9a869465",
+  "state": {
+    "phase": 3,
+    "settled": true,
+    "failed": false,
+    "launched": true,
+    "cancelled": false,
+    "revealRequested": true,
+    "clearingPriceUnits": "600",
+    "clearingPrice": "600000000000000000000",
+    "poolQuote": "3000000000000000000000",
+    "poolToken": "500000000000000000000000",
+    "token": "0xA85Ff926c152383C344e5eD0Cf6b961da4437777",
+    "pool": "0x5a1e6C19484Ca059e561400558897Fa69cddA1e4",
+    "bidCount": "10",
+    "ticketUnits": "1000",
+    "reserveUnits": "300",
+    "tickScale": "1000000000000000000",
+    "ticketAmount": "1000000000000000000000",
+    "closeTime": "1797921751",
+    "quoteToken": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+    "creator": "0xFAe501de460a3e4E9fa69af3301f42b279494f14",
+    "distributionInitialized": true,
+    "winners": [
+      "0xF6D01cE0Cd8F5F49bF2F362EF1cA9bc9cA87CbFC",
+      "0xb9BB354E7371914F49907b7Aa051E0e961670641",
+      "0xA4e489a028136667B0571f48468EcA9C4E74E476",
+      "0x8Db24bC6f494301A21b6d5c1e118aB7d63f27286",
+      "0x256583f4693e7a110D69BcA6b8Ab72d19946f1E6"
+    ],
+    "revealHandles": [
+      "0x61437f40934191b3a4217cdcb6282c198233b47bf9ff00000000000000610500",
+      "0x837d795431740db0bb5076e43c970bb8b20672cbe4ff00000000000000610500",
+      "0x2fd7d4b2ff30943047482c42d58474c9c68ff42c96ff00000000000000610500",
+      "0xcd08e748e58dafc8850bb5c06251b10e1fa2ad410dff00000000000000610500",
+      "0xb3698434e741ecb874216aef59a06e01b1cd32b863ff00000000000000610500",
+      "0x607d7425f73a808d01eee1cc2549a0b9a1a61a7fa7ff00000000000000610500"
+    ],
+    "description": "{\"v\":1,\"name\":\"Pentaseal\",\"symbol\":\"PSEAL\",\"quoteToken\":\"0x190c989d5665a0e404b444b53cae9abcfb600157\",\"targetRaise\":\"1500000000000000000000\",\"poolTokenRatio\":\"500000000000000000\",\"titleZh\":\"五封标拍卖发射\",\"titleEn\":\"Five sealed lots\",\"summaryZh\":\"五个等额份额，统一暗标竞价。固定保证金；第五高价清算；多数投标永久保密。\",\"summaryEn\":\"Five equal lots. One fixed ticket. Bids are FHE-sealed and stay secret; the fifth-highest bid sets one clearing price, the pool opens at that price via Flap, and losing bids are never revealed.\"}"
+  },
+  "txs": [
+    {
+      "label": "newLauncher",
+      "hash": "0x1a792a44a492fbc612b37d66a8df6eb17bf9564dd90ae634ba1ef8042342c59e",
+      "block": 149910809,
+      "status": "success",
+      "gasUsed": "1011319",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w0",
+      "hash": "0xe4ce35179c3f22295cc5d443b131d694b4a08a8f4369c93f1f4a42d3658d7d45",
+      "block": 149910890,
+      "status": "success",
+      "gasUsed": "1325051",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w1",
+      "hash": "0x2ee3a20cb2c6d255ecb064258b1562f966a496b0f6416144d4cde999965f0a33",
+      "block": 149910919,
+      "status": "success",
+      "gasUsed": "1323939",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w2",
+      "hash": "0xc766e1ac7d40bc1b43ae839da6bd7fa1a39aa64a12f5c04f29cd954f28cfb4f0",
+      "block": 149910957,
+      "status": "success",
+      "gasUsed": "1323971",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w3",
+      "hash": "0x91c8e2adb2bb3a6d81c067f21d41a4166563e05faee0b697b513c1cd935e838c",
+      "block": 149911008,
+      "status": "success",
+      "gasUsed": "1323963",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w4",
+      "hash": "0xfb598627320d0d90f56203b0b349b8f4c64fc09a3756e8ea5b3adc8d99d2dbe9",
+      "block": 149911029,
+      "status": "success",
+      "gasUsed": "1323975",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w5",
+      "hash": "0x9f67f71f77bcf404721c0f913fc8107bf2d6a807dc28c54df9be1e2ff27bbed6",
+      "block": 149911051,
+      "status": "success",
+      "gasUsed": "1323975",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w6",
+      "hash": "0xa0ecfb5d2d4ded13de1d5296ae5452221a257548bed79831a4f0478a92e893b3",
+      "block": 149911081,
+      "status": "success",
+      "gasUsed": "1323951",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w7",
+      "hash": "0xf229971d060fb043267b211e17c72f28fc3ca9d92bf57601941b598aed0cfeaf",
+      "block": 149911120,
+      "status": "success",
+      "gasUsed": "1323915",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w8",
+      "hash": "0x9047fbca3c86e0e7f2c45a2caabc6957ef8b1359f09910431eecb51b4efaf79d",
+      "block": 149911151,
+      "status": "success",
+      "gasUsed": "1323963",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "bid:w9",
+      "hash": "0xfa4490ae8adf47b151cbaa30e1d2e958ea4ef388204e2fdfab00dce4df68a4ee",
+      "block": 149911182,
+      "status": "success",
+      "gasUsed": "1323951",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "requestReveal",
+      "hash": "0xd4d5913513d367e1d914280d0a02adab2bf10fbb01012966f9ae872be320d86d",
+      "block": 149914160,
+      "status": "success",
+      "gasUsed": "425300",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "settle",
+      "hash": "0x03ed70066ffb795171024e5beaaa58a79d32880befd5e68bb47e738676c3a622",
+      "block": 149914173,
+      "status": "success",
+      "gasUsed": "5271804",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w0",
+      "hash": "0x15a12ed4cb47a3e9cc76b882b6b21b288790adced5d674783cfbb3f9311f975c",
+      "block": 149914195,
+      "status": "success",
+      "gasUsed": "238594",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w1",
+      "hash": "0xc05c7aa42cb631ee459dde72d5c91b3617c55594512103a6b0f887d49b4c6e08",
+      "block": 149914206,
+      "status": "success",
+      "gasUsed": "221494",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w2",
+      "hash": "0x42249851bf9e7669f2e45206e4b94e1a795c1b252e604e2f879a6b0b96f02596",
+      "block": 149914217,
+      "status": "success",
+      "gasUsed": "221494",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w3",
+      "hash": "0x0660f508aab3a02e3e059393bf0cd3c9068e23668e6dfebc0e64ac0f08eb3e3f",
+      "block": 149914229,
+      "status": "success",
+      "gasUsed": "221494",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w4",
+      "hash": "0x56d5276d04f7d20adcbbf011664ec3ca2f8d15134575f399568a0f976d18b556",
+      "block": 149914239,
+      "status": "success",
+      "gasUsed": "216694",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w5",
+      "hash": "0x51bde85751943a9db27d2a8eefdc60e2a5d4e100519240f75958028c30205a12",
+      "block": 149914250,
+      "status": "success",
+      "gasUsed": "101493",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w6",
+      "hash": "0xe8ba0a17b1d5cbda08ebcc8c143ef59690595718072c070b2079fea925dfb153",
+      "block": 149914252,
+      "status": "success",
+      "gasUsed": "101493",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w7",
+      "hash": "0xadc0bb62ff1d49a175c6ea40b2103808c5823c8f115063821c97dbbe84f8dcab",
+      "block": 149914255,
+      "status": "success",
+      "gasUsed": "101493",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w8",
+      "hash": "0xb653092107b4e162b1a6de867ada074b4862565e6e9e343840d8dbd91bb7f64f",
+      "block": 149914266,
+      "status": "success",
+      "gasUsed": "101493",
+      "effectiveGasPrice": "100000000"
+    },
+    {
+      "label": "claim:w9",
+      "hash": "0x5368190f0bdacfc595feccf64b1f96e7d6c333f04cdd07c24224d365b35445c0",
+      "block": 149914277,
+      "status": "success",
+      "gasUsed": "97115",
+      "effectiveGasPrice": "100000000"
+    }
+  ],
+  "bidders": [
+    {
+      "key": "w0",
+      "address": "0xF6D01cE0Cd8F5F49bF2F362EF1cA9bc9cA87CbFC",
+      "bidTx": "0xe4ce35179c3f22295cc5d443b131d694b4a08a8f4369c93f1f4a42d3658d7d45"
+    },
+    {
+      "key": "w1",
+      "address": "0xb9BB354E7371914F49907b7Aa051E0e961670641",
+      "bidTx": "0x2ee3a20cb2c6d255ecb064258b1562f966a496b0f6416144d4cde999965f0a33"
+    },
+    {
+      "key": "w2",
+      "address": "0xA4e489a028136667B0571f48468EcA9C4E74E476",
+      "bidTx": "0xc766e1ac7d40bc1b43ae839da6bd7fa1a39aa64a12f5c04f29cd954f28cfb4f0"
+    },
+    {
+      "key": "w3",
+      "address": "0x8Db24bC6f494301A21b6d5c1e118aB7d63f27286",
+      "bidTx": "0x91c8e2adb2bb3a6d81c067f21d41a4166563e05faee0b697b513c1cd935e838c"
+    },
+    {
+      "key": "w4",
+      "address": "0x256583f4693e7a110D69BcA6b8Ab72d19946f1E6",
+      "bidTx": "0xfb598627320d0d90f56203b0b349b8f4c64fc09a3756e8ea5b3adc8d99d2dbe9"
+    },
+    {
+      "key": "w5",
+      "address": "0xc25E4aACdd6987FF647506f0e3775b11Dc975BfF",
+      "bidTx": "0x9f67f71f77bcf404721c0f913fc8107bf2d6a807dc28c54df9be1e2ff27bbed6"
+    },
+    {
+      "key": "w6",
+      "address": "0x9043Fa8DB73c8B1120B77BE52242b344E2903CB7",
+      "bidTx": "0xa0ecfb5d2d4ded13de1d5296ae5452221a257548bed79831a4f0478a92e893b3"
+    },
+    {
+      "key": "w7",
+      "address": "0xC7A06b062ECDAFD29bA3d4Ec8601aca895C83d0f",
+      "bidTx": "0xf229971d060fb043267b211e17c72f28fc3ca9d92bf57601941b598aed0cfeaf"
+    },
+    {
+      "key": "w8",
+      "address": "0xe4c14de4842D04667CaaB8AA1aD1ef5394f506c3",
+      "bidTx": "0x9047fbca3c86e0e7f2c45a2caabc6957ef8b1359f09910431eecb51b4efaf79d"
+    },
+    {
+      "key": "w9",
+      "address": "0x006338f28E6cd0165DF635e799ED4d7Ccc58C549",
+      "bidTx": "0xfa4490ae8adf47b151cbaa30e1d2e958ea4ef388204e2fdfab00dce4df68a4ee"
+    }
+  ],
+  "claims": [
+    {
+      "key": "w0",
+      "address": "0xF6D01cE0Cd8F5F49bF2F362EF1cA9bc9cA87CbFC",
+      "txHash": "0x15a12ed4cb47a3e9cc76b882b6b21b288790adced5d674783cfbb3f9311f975c",
+      "block": 149914195
+    },
+    {
+      "key": "w1",
+      "address": "0xb9BB354E7371914F49907b7Aa051E0e961670641",
+      "txHash": "0xc05c7aa42cb631ee459dde72d5c91b3617c55594512103a6b0f887d49b4c6e08",
+      "block": 149914206
+    },
+    {
+      "key": "w2",
+      "address": "0xA4e489a028136667B0571f48468EcA9C4E74E476",
+      "txHash": "0x42249851bf9e7669f2e45206e4b94e1a795c1b252e604e2f879a6b0b96f02596",
+      "block": 149914217
+    },
+    {
+      "key": "w3",
+      "address": "0x8Db24bC6f494301A21b6d5c1e118aB7d63f27286",
+      "txHash": "0x0660f508aab3a02e3e059393bf0cd3c9068e23668e6dfebc0e64ac0f08eb3e3f",
+      "block": 149914229
+    },
+    {
+      "key": "w4",
+      "address": "0x256583f4693e7a110D69BcA6b8Ab72d19946f1E6",
+      "txHash": "0x56d5276d04f7d20adcbbf011664ec3ca2f8d15134575f399568a0f976d18b556",
+      "block": 149914239
+    },
+    {
+      "key": "w5",
+      "address": "0xc25E4aACdd6987FF647506f0e3775b11Dc975BfF",
+      "txHash": "0x51bde85751943a9db27d2a8eefdc60e2a5d4e100519240f75958028c30205a12",
+      "block": 149914250
+    },
+    {
+      "key": "w6",
+      "address": "0x9043Fa8DB73c8B1120B77BE52242b344E2903CB7",
+      "txHash": "0xe8ba0a17b1d5cbda08ebcc8c143ef59690595718072c070b2079fea925dfb153",
+      "block": 149914252
+    },
+    {
+      "key": "w7",
+      "address": "0xC7A06b062ECDAFD29bA3d4Ec8601aca895C83d0f",
+      "txHash": "0xadc0bb62ff1d49a175c6ea40b2103808c5823c8f115063821c97dbbe84f8dcab",
+      "block": 149914255
+    },
+    {
+      "key": "w8",
+      "address": "0xe4c14de4842D04667CaaB8AA1aD1ef5394f506c3",
+      "txHash": "0xb653092107b4e162b1a6de867ada074b4862565e6e9e343840d8dbd91bb7f64f",
+      "block": 149914266
+    },
+    {
+      "key": "w9",
+      "address": "0x006338f28E6cd0165DF635e799ED4d7Ccc58C549",
+      "txHash": "0x5368190f0bdacfc595feccf64b1f96e7d6c333f04cdd07c24224d365b35445c0",
+      "block": 149914277
+    }
+  ],
+  "token": {
+    "address": "0xA85Ff926c152383C344e5eD0Cf6b961da4437777",
+    "name": "Pentaseal",
+    "symbol": "PSEAL",
+    "decimals": 18,
+    "totalSupply": "1000000000000000000000000",
+    "launcherBalance": "0",
+    "deadBalance": "0",
+    "winnerBalances": [
+      {
+        "address": "0xF6D01cE0Cd8F5F49bF2F362EF1cA9bc9cA87CbFC",
+        "tokens": "100000000000000000000000"
+      },
+      {
+        "address": "0xb9BB354E7371914F49907b7Aa051E0e961670641",
+        "tokens": "100000000000000000000000"
+      },
+      {
+        "address": "0xA4e489a028136667B0571f48468EcA9C4E74E476",
+        "tokens": "100000000000000000000000"
+      },
+      {
+        "address": "0x8Db24bC6f494301A21b6d5c1e118aB7d63f27286",
+        "tokens": "100000000000000000000000"
+      },
+      {
+        "address": "0x256583f4693e7a110D69BcA6b8Ab72d19946f1E6",
+        "tokens": "100000000000000000000000"
+      }
+    ]
+  },
+  "pool": {
+    "address": "0x5a1e6C19484Ca059e561400558897Fa69cddA1e4",
+    "factory": "0x6725F303b657a9451d8BA641348b6761A6CC7a17",
+    "token0": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+    "token1": "0xA85Ff926c152383C344e5eD0Cf6b961da4437777",
+    "reserve0": "3000000000000000000000",
+    "reserve1": "500000000000000000000000",
+    "lpTotalSupply": "38729833462074168851792",
+    "lpDeadBalance": "38729833462074168850792",
+    "lpZeroBalance": "1000",
+    "lpBurned": true
+  },
+  "balances": {
+    "launcherQuote": "0",
+    "launcherToken": "0"
+  },
+  "claimResults": [
+    {
+      "key": "w0",
+      "address": "0xF6D01cE0Cd8F5F49bF2F362EF1cA9bc9cA87CbFC",
+      "isWinner": true,
+      "claimed": true,
+      "tokens": "100000000000000000000000",
+      "quoteBalance": "400000000000000000000"
+    },
+    {
+      "key": "w1",
+      "address": "0xb9BB354E7371914F49907b7Aa051E0e961670641",
+      "isWinner": true,
+      "claimed": true,
+      "tokens": "100000000000000000000000",
+      "quoteBalance": "400000000000000000000"
+    },
+    {
+      "key": "w2",
+      "address": "0xA4e489a028136667B0571f48468EcA9C4E74E476",
+      "isWinner": true,
+      "claimed": true,
+      "tokens": "100000000000000000000000",
+      "quoteBalance": "400000000000000000000"
+    },
+    {
+      "key": "w3",
+      "address": "0x8Db24bC6f494301A21b6d5c1e118aB7d63f27286",
+      "isWinner": true,
+      "claimed": true,
+      "tokens": "100000000000000000000000",
+      "quoteBalance": "400000000000000000000"
+    },
+    {
+      "key": "w4",
+      "address": "0x256583f4693e7a110D69BcA6b8Ab72d19946f1E6",
+      "isWinner": true,
+      "claimed": true,
+      "tokens": "100000000000000000000000",
+      "quoteBalance": "400000000000000000000"
+    },
+    {
+      "key": "w5",
+      "address": "0xc25E4aACdd6987FF647506f0e3775b11Dc975BfF",
+      "isWinner": false,
+      "claimed": true,
+      "tokens": "0",
+      "quoteBalance": "1000000000000000000000"
+    },
+    {
+      "key": "w6",
+      "address": "0x9043Fa8DB73c8B1120B77BE52242b344E2903CB7",
+      "isWinner": false,
+      "claimed": true,
+      "tokens": "0",
+      "quoteBalance": "1000000000000000000000"
+    },
+    {
+      "key": "w7",
+      "address": "0xC7A06b062ECDAFD29bA3d4Ec8601aca895C83d0f",
+      "isWinner": false,
+      "claimed": true,
+      "tokens": "0",
+      "quoteBalance": "1000000000000000000000"
+    },
+    {
+      "key": "w8",
+      "address": "0xe4c14de4842D04667CaaB8AA1aD1ef5394f506c3",
+      "isWinner": false,
+      "claimed": true,
+      "tokens": "0",
+      "quoteBalance": "1000000000000000000000"
+    },
+    {
+      "key": "w9",
+      "address": "0x006338f28E6cd0165DF635e799ED4d7Ccc58C549",
+      "isWinner": false,
+      "claimed": true,
+      "tokens": "0",
+      "quoteBalance": "1000000000000000000000"
+    }
+  ]
+}

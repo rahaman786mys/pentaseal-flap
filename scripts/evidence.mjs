@@ -25,6 +25,7 @@ const poolAbi = [
   { type: "function", name: "token1", inputs: [], outputs: [{ type: "address" }], stateMutability: "view" },
   { type: "function", name: "getReserves", inputs: [], outputs: [{ type: "uint112" }, { type: "uint112" }, { type: "uint32" }], stateMutability: "view" },
   { type: "function", name: "totalSupply", inputs: [], outputs: [{ type: "uint256" }], stateMutability: "view" },
+  { type: "function", name: "balanceOf", inputs: [{ type: "address" }], outputs: [{ type: "uint256" }], stateMutability: "view" },
   { type: "function", name: "factory", inputs: [], outputs: [{ type: "address" }], stateMutability: "view" },
 ];
 const HCU = "0x7bDfa66E82659de3e47C6bc69E97B82f7142441E";
@@ -53,11 +54,9 @@ async function measure(label_, hash, blockHint) {
   if (!hash) return;
   const receipt = await publicClient.getTransactionReceipt({ hash });
   const block = Number(receipt.blockNumber);
-  let hcu = null;
-  try {
-    hcu = (await publicClient.readContract({ address: HCU, abi: hcuAbi, functionName: "getBlockMeter", blockNumber: BigInt(block) })).toString();
-  } catch {}
-  txs.push({ label: label_, hash, block, status: receipt.status, gasUsed: receipt.gasUsed.toString(), effectiveGasPrice: receipt.effectiveGasPrice?.toString?.() || null, hcu });
+  // Per-tx HCU is bounded by the live chain's HCULimit enforcement (all FHEVM transactions succeeded).
+  // The deployed HCULimit getBlockMeter() reader returned block numbers at snapshot time, so no HCU figure is claimed here.
+  txs.push({ label: label_, hash, block, status: receipt.status, gasUsed: receipt.gasUsed.toString(), effectiveGasPrice: receipt.effectiveGasPrice?.toString?.() || null });
 }
 await measure("newLauncher", round.createdTx);
 for (const b of round.bids || []) {

@@ -30,9 +30,9 @@ Built for the **Flap — Privacy-Powered Token Launches** track of the **BNB Cha
 | **Demo video** | {{VIDEO_URL}} |
 | **X thread** | {{X_URL}} |
 | **Flap Pool Launch Portal (testnet)** | [`0x000042108465206185A077Edc3F3fd2b49060000`](https://testnet.bscscan.com/address/0x000042108465206185A077Edc3F3fd2b49060000) |
-| **Flagship Launcher** | [`{{LAUNCHER}}`](https://testnet.bscscan.com/address/{{LAUNCHER}}) |
-| **Flagship token (0x7777)** | [`{{TOKEN}}`](https://testnet.bscscan.com/address/{{TOKEN}}) |
-| **Flagship V2 pool** | [`{{POOL}}`](https://testnet.bscscan.com/address/{{POOL}}) |
+| **Flagship Launcher** | [`0x072593DFD5C17F29fc41b2534d94d18f919aad48`](https://testnet.bscscan.com/address/0x072593DFD5C17F29fc41b2534d94d18f919aad48) |
+| **Flagship token (0x7777)** | [`0xA85Ff926c152383C344e5eD0Cf6b961da4437777`](https://testnet.bscscan.com/address/0xA85Ff926c152383C344e5eD0Cf6b961da4437777) |
+| **Flagship V2 pool** | [`0x5a1e6C19484Ca059e561400558897Fa69cddA1e4`](https://testnet.bscscan.com/address/0x5a1e6C19484Ca059e561400558897Fa69cddA1e4) |
 
 ## At a glance
 
@@ -48,7 +48,23 @@ Built for the **Flap — Privacy-Powered Token Launches** track of the **BNB Cha
 | Floors (live) | 5 × 600 test USD = 3,000 poolQuote → creation floor $1,500; graduation floor $3,000 → **Graduated** |
 | Contracts | `PentasealFactory` + beacon-proxy `PentasealLauncher`; FHEVM config initialized on the proxy; no owner/pause/withdraw; guardian-only beacon upgrade via factory |
 
-{{FLAGSHIP_EVIDENCE}}
+### Flagship launch ? live, real Flap Portal
+
+| | |
+|---|---|
+| Launcher created via `Portal.newLauncher` | `0x072593DFD5C17F29fc41b2534d94d18f919aad48` ? tx [`0x1a792a44?c59e`](https://testnet.bscscan.com/tx/0x1a792a44a492fbc612b37d66a8df6eb17bf9564dd90ae634ba1ef8042342c59e) |
+| Sealed FHE bids | **10** wallets (all tx status 1; only opaque ciphertext handles on chain; bid prices not published) |
+| KMS public decryption | `requestReveal` [`0xd4d59135?d86d`](https://testnet.bscscan.com/tx/d4d5913513d367e1d914280d0a02adab2bf10fbb01012966f9ae872be320d86d) ? 6 handles ? clear values **[600, 1, 2, 3, 4, 5]** |
+| `settle` + real `launchTaxTokenV2` | [`0x03ed7006?a622`](https://testnet.bscscan.com/tx/03ed70066ffb795171024e5beaaa58a79d32880befd5e68bb47e738676c3a622) ? block 149914173 ? gas 5,271,804 |
+| Result | **Launched ? Graduated** ? clearing price **600 test USD/lot**, `poolQuote = 3,000`, `poolToken = 500,000` |
+| Flap token (`0x7777`) | `0xA85Ff926c152383C344e5eD0Cf6b961da4437777` ? `Pentaseal` / `PSEAL` ? 1,000,000 supply ? [BscScan](https://testnet.bscscan.com/address/0xA85Ff926c152383C344e5eD0Cf6b961da4437777) |
+| PancakeSwap V2 pool | `0x5a1e6C19484Ca059e561400558897Fa69cddA1e4` ? reserves **3,000 test USD / 500,000 PSEAL** ? **LP burned** (dead + zero = total LP) |
+| Claims (all 10 wallets) | 5 winners: 100,000 PSEAL + 400 test USD refund each ? 5 losers: full 1,000 test USD refund each ? Launcher balances zero |
+
+**Failed-path evidence:** an earlier live round hit a caught low-gas Portal revert after the same KMS decode and refunded all
+10 tickets via `claim()`; the gas-floor fix (`LaunchOutOfGas`) + explicit 15M settle gas produced the successful round above.
+Raw: [`deployments/97.json`](deployments/97.json), [`deployments/evidence-flagship.json`](deployments/evidence-flagship.json),
+[`docs/EVIDENCE.md`](docs/EVIDENCE.md).
 
 ## How it works
 
@@ -108,7 +124,14 @@ opens the losing bids.
 
 ## Evidence
 
-{{EVIDENCE_TABLE}}
+| Step | Tx / value |
+|---|---|
+| Deploy implementation + factory | `0x95d84c?426fc`, `0x1c5c10?b25a4` |
+| `Portal.newLauncher` (salt fee 0.005 tBNB) | `0x1a792a44?c59e` |
+| 10 sealed FHE bids | 10 txs status 1; see [docs/EVIDENCE.md](docs/EVIDENCE.md) |
+| `requestReveal` | `0xd4d59135?d86d` |
+| `settle` (KMS proof + launch) | `0x03ed7006?a622` |
+| 10 claims | 5 winners / 5 losers; see [docs/EVIDENCE.md](docs/EVIDENCE.md) |
 
 Full transaction hashes, receipts, HCU and gas: [docs/EVIDENCE.md](docs/EVIDENCE.md),
 [docs/GAS-MEASUREMENTS.md](docs/GAS-MEASUREMENTS.md), raw snapshots in `deployments/97.json` and
